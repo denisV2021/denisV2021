@@ -53,14 +53,13 @@ Python · GigaChat / OpenAI · ChromaDB · Weaviate · Pinecone · n8n · Docker
 ## Статистика GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=denisV2021&show_icons=true&theme=tokyonight&hide_border=true&locale=ru" height="170" alt="Статистика GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=denisV2021&layout=compact&theme=tokyonight&hide_border=true&locale=ru" height="170" alt="Языки программирования" />
+  <img src="stats.svg" width="830" alt="Статистика GitHub: репозитории, звёзды, подписчики, языки" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=denisV2021&theme=tokyonight&hide_border=true&locale=ru" height="170" alt="Серия коммитов" />
+  <img src="https://img.shields.io/github/followers/denisV2021?style=for-the-badge&logo=github&label=Follow" alt="Подписчики" />
+  <img src="https://img.shields.io/github/last-commit/denisV2021/rag-assistant-gigachat?style=for-the-badge&logo=github&label=Last%20commit" alt="Последний коммит" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=denisV2021&theme=tokyo-night&hide_border=true" alt="График активности" />
-</p>
+<sub>Карточка обновляется автоматически: GitHub Actions → <code>scripts/generate_stats.py</code>.</sub>
