@@ -43,6 +43,7 @@ Python · GigaChat / OpenAI · ChromaDB · Weaviate · Pinecone · n8n · Docker
 | [**project_CompetitionMonitor**](https://github.com/denisV2021/project_CompetitionMonitor) | AI-анализатор конкурентов: скриншот сайта, текст или ссылка → разбор, оценки `design_score` и `animation_potential` | GigaChat vision, FastAPI, Selenium, PyQt6 |
 | [**Voltmeter**](https://github.com/denisV2021/Voltmeter) | Вольтметр на STM32F051 + FreeRTOS: ADC1, USART1, разбор команд, светодиод | C++, STM32F0 SPL, IAR |
 | [**counter**](https://github.com/denisV2021/counter) | Счётчик импульсов на AT32F407VGT7 + FreeRTOS: EXINT1, семафоры, очередь, передача по USART1 | C++, Artery SPL, IAR |
+| [**smart-home**](https://github.com/denisV2021/smart-home) | Система домашней автоматизации из трёх устройств: пульт с DWIN HMI, датчик TMP117 и силовой модуль на симисторе; общение по радио CMT2300A | C, AT32F413, CMT2300A, IAR |
 
 ## Контакты
 
