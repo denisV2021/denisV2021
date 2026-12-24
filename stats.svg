@@ -2,7 +2,7 @@
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1b26"/><stop offset="1" stop-color="#16161e"/></linearGradient></defs>
 <rect x="1" y="1" width="828" height="230" rx="18" fill="url(#bg)" stroke="#414868" stroke-width="1.5"/>
 <text x="28" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#7dcfff">GITHUB · DENISV2021</text>
-<text x="28" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#7aa2f7">6</text>
+<text x="28" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#7aa2f7">8</text>
 <text x="28" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b93b0">Репозиториев</text>
 <text x="218" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#e0af68">0</text>
 <text x="218" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b93b0">Звёзд</text>
@@ -11,19 +11,19 @@
 <text x="598" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#bb9af7">8</text>
 <text x="598" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b93b0">Языков</text>
 <text x="28" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b93b0">Языки по объёму кода</text>
-<rect x="28.0" y="136" width="734.9" height="10" rx="4" fill="#7aa2f7"/>
-<rect x="764.9" y="136" width="13.1" height="10" rx="4" fill="#9ece6a"/>
-<rect x="780.0" y="136" width="11.6" height="10" rx="4" fill="#bb9af7"/>
-<rect x="793.7" y="136" width="1.9" height="10" rx="4" fill="#f7768e"/>
-<rect x="797.5" y="136" width="0.5" height="10" rx="4" fill="#e0af68"/>
-<rect x="798.9" y="136" width="0.5" height="10" rx="4" fill="#7dcfff"/>
-<rect x="800.1" y="136" width="0.5" height="10" rx="4" fill="#73daca"/>
-<rect x="801.2" y="136" width="0.5" height="10" rx="4" fill="#7aa2f7"/>
+<rect x="28.0" y="136" width="724.4" height="10" rx="4" fill="#7aa2f7"/>
+<rect x="754.4" y="136" width="21.6" height="10" rx="4" fill="#9ece6a"/>
+<rect x="778.0" y="136" width="12.9" height="10" rx="4" fill="#bb9af7"/>
+<rect x="792.9" y="136" width="1.8" height="10" rx="4" fill="#f7768e"/>
+<rect x="796.8" y="136" width="0.5" height="10" rx="4" fill="#e0af68"/>
+<rect x="798.3" y="136" width="0.5" height="10" rx="4" fill="#7dcfff"/>
+<rect x="799.6" y="136" width="0.5" height="10" rx="4" fill="#73daca"/>
+<rect x="801.0" y="136" width="0.5" height="10" rx="4" fill="#7aa2f7"/>
 <circle cx="33" cy="172" r="5" fill="#7aa2f7"/>
-<text x="44" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">C 95%</text>
+<text x="44" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">C 94%</text>
 <circle cx="103" cy="172" r="5" fill="#9ece6a"/>
-<text x="114" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">Assembly 2%</text>
-<circle cx="217" cy="172" r="5" fill="#bb9af7"/>
-<text x="228" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">Python 2%</text>
-<text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#8b93b0">обновлено 23.12.2026 · автоматически, GitHub Actions</text>
+<text x="114" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">Python 3%</text>
+<circle cx="202" cy="172" r="5" fill="#bb9af7"/>
+<text x="213" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c0caf5">Assembly 2%</text>
+<text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#8b93b0">обновлено 24.12.2026 · автоматически, GitHub Actions</text>
 </svg>
